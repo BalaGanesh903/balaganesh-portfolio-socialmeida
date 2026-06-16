@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balaganesh — Social Media Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F5F6FA;color:#1A1A2E;padding:2rem 1rem}
+.page{max-width:760px;margin:0 auto}
+.hero{background:#fff;border-radius:12px;border:1px solid #E5E7EB;padding:2rem 2rem 1.5rem;margin-bottom:1.25rem}
+.name{font-size:28px;font-weight:600;margin-bottom:4px;color:#1A1A2E}
+.tagline{font-size:14px;color:#6B7280;margin-bottom:1.25rem}
+.contact-row{display:flex;flex-wrap:wrap;gap:10px}
+.contact-pill{display:flex;align-items:center;gap:6px;font-size:12px;background:#F9FAFB;border:1px solid #E5E7EB;border-radius:8px;padding:5px 12px;color:#6B7280;text-decoration:none}
+.contact-pill i{font-size:14px;color:#9CA3AF}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:1.25rem}
+.metric{background:#fff;border-radius:12px;border:1px solid #E5E7EB;padding:1rem;text-align:center}
+.metric-val{font-size:22px;font-weight:600;color:#185FA5;margin-bottom:2px}
+.metric-label{font-size:11px;color:#6B7280}
+.card{background:#fff;border-radius:12px;border:1px solid #E5E7EB;padding:1.5rem;margin-bottom:1.25rem}
+.section-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:#6B7280;margin-bottom:1rem;display:flex;align-items:center;gap:8px}
+.section-title::after{content:'';flex:1;height:1px;background:#E5E7EB}
+.campaigns{display:flex;flex-direction:column;gap:10px}
+.campaign{background:#F9FAFB;border-radius:8px;padding:1rem 1.25rem;border:1px solid #E5E7EB}
+.campaign-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.campaign-creator{font-size:14px;font-weight:600}
+.campaign-tag{font-size:11px;background:#E6F1FB;color:#185FA5;border-radius:6px;padding:3px 10px}
+.campaign-desc{font-size:12px;color:#6B7280;margin-bottom:10px;line-height:1.5}
+.campaign-stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat-pill{font-size:12px;display:flex;flex-direction:column;align-items:center;background:#fff;border:1px solid #E5E7EB;border-radius:8px;padding:6px 14px;min-width:80px}
+.stat-val{font-weight:600;font-size:13px;color:#1A1A2E}
+.stat-key{font-size:10px;color:#9CA3AF;margin-top:1px}
+.campaign-link{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#185FA5;text-decoration:none;margin-top:8px}
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.social-card{background:#F9FAFB;border-radius:8px;border:1px solid #E5E7EB;padding:1rem 1.25rem;text-decoration:none;color:#1A1A2E;display:block}
+.social-name{font-size:14px;font-weight:600;margin:6px 0 2px}
+.social-sub{font-size:12px;color:#6B7280;margin-bottom:8px}
+.social-stats{display:flex;gap:12px}
+.social-stat{font-size:11px;color:#6B7280}
+.social-stat span{font-weight:600;color:#1A1A2E}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.skill-item{display:flex;align-items:center;gap:8px;font-size:13px;color:#6B7280}
+.skill-item i{font-size:15px;color:#185FA5}
+.exp-item{margin-bottom:1rem}
+.exp-item:last-child{margin-bottom:0}
+.exp-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:3px}
+.exp-title{font-size:14px;font-weight:600}
+.exp-period{font-size:11px;color:#9CA3AF}
+.exp-company{font-size:12px;color:#185FA5;margin-bottom:6px}
+.exp-bullets{list-style:none;padding:0}
+.exp-bullets li{font-size:12px;color:#6B7280;line-height:1.6;padding-left:14px;position:relative;margin-bottom:2px}
+.exp-bullets li::before{content:'·';position:absolute;left:0;color:#185FA5;font-weight:600}
+.divider{height:1px;background:#E5E7EB;margin:1rem 0}
+.footer{text-align:center;font-size:11px;color:#9CA3AF;margin-top:1.5rem;padding-bottom:1rem}
+@media(max-width:540px){.metrics{grid-template-columns:1fr 1fr}.social-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hero">
+    <div class="name">Balaganesh</div>
+    <div class="tagline">Social Media Executive &nbsp;·&nbsp; Content Strategy &nbsp;·&nbsp; Performance Analytics &nbsp;·&nbsp; Influencer Direction</div>
+    <div class="contact-row">
+      <a class="contact-pill" href="tel:9182990077"><i class="ti ti-phone"></i>9182990077</a>
+      <a class="contact-pill" href="mailto:ganeshbala903@gmail.com"><i class="ti ti-mail"></i>ganeshbala903@gmail.com</a>
+      <a class="contact-pill" href="https://www.instagram.com/avinashbizconnect" target="_blank"><i class="ti ti-brand-instagram"></i>@avinashbizconnect</a>
+      <span class="contact-pill"><i class="ti ti-map-pin"></i>Hyderabad, Telangana</span>
+    </div>
+  </div>
+
+  <div class="metrics">
+    <div class="metric"><div class="metric-val">18,000+</div><div class="metric-label">Instagram followers</div></div>
+    <div class="metric"><div class="metric-val">7,550+</div><div class="metric-label">YouTube subscribers</div></div>
+    <div class="metric"><div class="metric-val">456+</div><div class="metric-label">Content published</div></div>
+    <div class="metric"><div class="metric-val">1,86,463+</div><div class="metric-label">Campaign impressions</div></div>
+  </div>
+
+  <div class="card">
+    <div class="section-title"><i class="ti ti-chart-bar"></i> Campaign Results — Tru Hair & Skin</div>
+    <div class="campaigns">
+      <div class="campaign">
+        <div class="campaign-head"><span class="campaign-creator">@raju811990</span><span class="campaign-tag">Hook-driven script</span></div>
+        <div class="campaign-desc">Pain-point hook script built to stop the scroll in 3 seconds. Same script replicated for a second creator (@padayappa) proving scalability.</div>
+        <div class="campaign-stats">
+          <div class="stat-pill"><span class="stat-val">94,255</span><span class="stat-key">Impressions</span></div>
+          <div class="stat-pill"><span class="stat-val">₹35</span><span class="stat-key">Avg CPM</span></div>
+          <div class="stat-pill"><span class="stat-val">56.62%</span><span class="stat-key">3-sec view rate</span></div>
+          <div class="stat-pill"><span class="stat-val">0.8%</span><span class="stat-key">OCTR</span></div>
+        </div>
+        <a class="campaign-link" href="https://www.instagram.com/reel/DXybAoLB-MG/" target="_blank"><i class="ti ti-external-link" style="font-size:12px"></i> View reel</a>
+      </div>
+      
+      <div class="campaign">
+        <div class="campaign-head"><span class="campaign-creator">@naresh_bukya</span><span class="campaign-tag">CTA-conversion focus</span></div>
+        <div class="campaign-desc">CTA-driven script aimed at direct action. Highest OCTR of 1.38% across all campaigns — superior click quality despite higher CPM.</div>
+        <div class="campaign-stats">
+          <div class="stat-pill"><span class="stat-val">44,808</span><span class="stat-key">Impressions</span></div>
+          <div class="stat-pill"><span class="stat-val">₹96</span><span class="stat-key">Avg CPM</span></div>
+          <div class="stat-pill"><span class="stat-val">30.91%</span><span class="stat-key">3-sec view rate</span></div>
+          <div class="stat-pill"><span class="stat-val">1.38%</span><span class="stat-key">OCTR</span></div>
+        </div>
+        <a class="campaign-link" href="https://www.instagram.com/p/DYCchBoR95p/" target="_blank"><i class="ti ti-external-link" style="font-size:12px"></i> View post</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title"><i class="ti ti-brand-instagram"></i> Social Media Presence</div>
+    <div class="social-grid">
+      <a class="social-card" href="https://www.instagram.com/avinashbizconnect" target="_blank">
+        <i class="ti ti-brand-instagram" style="font-size:20px;color:#185FA5"></i>
+        <div class="social-name">Instagram</div>
+        <div class="social-sub">@avinashbizconnect</div>
+        <div class="social-stats">
+          <div class="social-stat"><span>18,000+</span> followers</div>
+          <div class="social-stat"><span>215</span> posts</div>
+        </div>
+      </a>
+      <a class="social-card" href="https://www.youtube.com/@AvinashBizConnect" target="_blank">
+        <i class="ti ti-brand-youtube" style="font-size:20px;color:#185FA5"></i>
+        <div class="social-name">YouTube</div>
+        <div class="social-sub">@AvinashBizConnect</div>
+        <div class="social-stats">
+          <div class="social-stat"><span>7,550+</span> subscribers</div>
+          <div class="social-stat"><span>241</span> videos</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title"><i class="ti ti-briefcase"></i> Experience</div>
+    <div class="exp-item">
+      <div class="exp-head"><div class="exp-title">Brand Strategist</div><div class="exp-period">Apr 2026 – May 2026</div></div>
+      <div class="exp-company">Tru Hair and Skin, Hyderabad</div>
+      <ul class="exp-bullets">
+        <li>Managing influencer content pipeline — script to publish — for a D2C personal care brand</li>
+        <li>3 campaigns: 1,86,463+ impressions, avg OCTR 1.13% within 24 hours</li>
+        <li>Track weekly analytics and prepare performance reports for brand team</li>
+        <li>Monitor algorithm updates, trends, and competitor activity continuously</li>
+      </ul>
+    </div>
+    <div class="divider"></div>
+    <div class="exp-item">
+      <div class="exp-head"><div class="exp-title">Social Media Manager</div><div class="exp-period">Dec 2024 – Apr 2026</div></div>
+      <div class="exp-company">Avinash Biz Connect (Freelance)</div>
+      <ul class="exp-bullets">
+        <li>Grew Instagram 0 → 18,000+ followers & YouTube 0 → 7,550+ subs — 100% organic</li>
+        <li>Published 456+ Reels, Shorts, and Carousels solo, end-to-end</li>
+        <li>Managed content calendar, analytics tracking, and community engagement independently</li>
+      </ul>
+    </div>
+    <div class="divider"></div>
+    <div class="exp-item">
+      <div class="exp-head"><div class="exp-title">Social Media & Content Strategist</div><div class="exp-period">2023 – 2024</div></div>
+      <div class="exp-company">Freelance</div>
+      <ul class="exp-bullets">
+        <li>Delivered full content packages — strategy, copy, creatives, scheduling — for multiple clients</li>
+        <li>Managed pages across niches; conducted competitor research for differentiation</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title"><i class="ti ti-tools"></i> Skills & Tools</div>
+    <div class="skills-grid">
+      <div class="skill-item"><i class="ti ti-calendar"></i>Content calendar management</div>
+      <div class="skill-item"><i class="ti ti-chart-line"></i>Performance tracking & reporting</div>
+      <div class="skill-item"><i class="ti ti-trending-up"></i>Trend monitoring & algorithm updates</div>
+      <div class="skill-item"><i class="ti ti-users"></i>Audience engagement & community mgmt</div>
+      <div class="skill-item"><i class="ti ti-video"></i>Short-form video (Reels, Shorts)</div>
+      <div class="skill-item"><i class="ti ti-eye"></i>Competitor analysis</div>
+      <div class="skill-item"><i class="ti ti-brand-instagram"></i>Meta Business Suite</div>
+      <div class="skill-item"><i class="ti ti-brand-youtube"></i>YouTube Studio & Analytics</div>
+      <div class="skill-item"><i class="ti ti-palette"></i>Canva, CapCut, Premiere Pro</div>
+      <div class="skill-item"><i class="ti ti-writing"></i>Telugu & English copywriting</div>
+    </div>
+  </div>
+
+  <div class="footer">Built for NxtWave Social Media Executive application &nbsp;·&nbsp; Balaganesh &nbsp;·&nbsp; ganeshbala903@gmail.com</div>
+</div>
+</body>
+</html>
